@@ -1,0 +1,9 @@
+,Accuracy,F1-Score
+Logistic Regression,0.8605,0.4384
+Linear SVM,0.8639,0.4286
+Kernel SVM (RBF),0.8639,0.3333
+Perceptron,0.8027,0.4082
+Decision Tree,0.7585,0.3604
+Random Forest,0.8401,0.1754
+XGBoost,0.8673,0.381
+Neural Network (MLP),0.8537,0.4941

@@ -1,0 +1,7 @@
+,RMSE,R²
+Linear Regression,4816.21,-0.0613
+Elastic Net,4759.35,-0.0364
+Decision Tree Reg,6384.69,-0.8652
+Random Forest Reg,4823.03,-0.0643
+XGBoost Reg,5314.51,-0.2923
+Neural Network Reg,4784.52,-0.0474
